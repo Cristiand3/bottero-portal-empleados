@@ -1,0 +1,38 @@
+# macOS
+.DS_Store
+._*
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node / npm (if running pptxgenjs scripts inside the repo)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# Python / venv
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.log
+
+# User-specific data that shouldn't leak to the public repo
+secrets/
+*.env
+.env.local
+
+# Specific project files that shouldn't be in the skill repo
+C_\Users_*/
+C:\*
+**/iteration-*/
